@@ -292,4 +292,3 @@ manage/            Setting up many phones at once, for schools
 1. Register the domains and accounts, and run a trademark search.
 2. How costs such as servers for remote access are covered, now that nothing is sold.
 3. Phones and TVs available for testing, with brand, model and memory.
-4. A contact address for security reports.

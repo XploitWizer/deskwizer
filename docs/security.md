@@ -47,4 +47,4 @@ screens show different numbers.
 
 ## Reporting a problem
 
-A contact address for security reports still has to be set up; see [PLAN](../PLAN.md), open decisions.
+Please report it privately, not in a public issue. [SECURITY](../SECURITY.md) says how and what to include.

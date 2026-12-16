@@ -24,4 +24,4 @@
 
 In the project folder: [README](../README.md) to build and run it, [PLAN](../PLAN.md) for where it is going,
 [CHANGELOG](../CHANGELOG.md) for what changed, [CONTRIBUTING](../CONTRIBUTING.md) before changing code, [LICENSE](../LICENSE) for the
-MIT licence, [TRADEMARKS](../TRADEMARKS.md) for the name and logo.
+MIT licence, [TRADEMARKS](../TRADEMARKS.md) for the name and logo, [SECURITY](../SECURITY.md) to report a weakness.

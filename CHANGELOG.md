@@ -9,6 +9,9 @@ Nothing has been released yet. Dates are when the work was finished.
 - Both apps show their licences and those of the libraries inside them, under **Free and open source**.
 - The name and logo stay reserved for Xploitwizer; see [TRADEMARKS](TRADEMARKS.md).
 
+**Security**
+- [SECURITY](SECURITY.md) says how to report a weakness privately.
+
 **Typing and languages**
 - Every keyboard layout and language of the laptop can be typed, including Hindi, accents, input methods and emoji.
 - Tablets have an on-screen keyboard with Esc, Tab, Ctrl and arrows.

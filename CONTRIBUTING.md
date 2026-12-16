@@ -26,6 +26,10 @@ Read [Architecture](docs/architecture.md), above all "Things worth knowing". Mos
 - Update the documents your change touches, and [CHANGELOG](CHANGELOG.md).
 - Never commit keys, the link with the secret, or pictures of a QR code.
 
+## Security problems
+
+Do not open a public issue for them. [SECURITY](SECURITY.md) says how to report one privately.
+
 ## Licence
 
 Deskwizer is under the [MIT licence](LICENSE). By contributing you agree that your work is under it too, and

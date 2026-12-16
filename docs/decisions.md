@@ -4,6 +4,7 @@ What was decided, why, and what it costs. Newest first.
 
 | Date | Decision | Why | Price |
 |---|---|---|---|
+| 2026-12-16 | Security problems are reported through GitHub's private form; see [SECURITY](../SECURITY.md) | Private, and no email address has to be published | Reporters need a GitHub account |
 | 2026-12-16 | The name and logo are reserved for Xploitwizer; see [TRADEMARKS](../TRADEMARKS.md) | People must be able to tell our app from an altered one, because it gets powerful access | Versions by others need their own name |
 | 2026-12-16 | Everything is open source under the MIT licence for good, on Xploitwizer's GitHub; never a paid version | Deskwizer should belong to everyone | Others may build closed products from it; nothing is earned by selling features |
 | 2026-12-16 | Samsung and LG TVs are served by Miracast, not by their browsers | Their documents promise WebRTC for few or no versions; Miracast is built into many of them | Needs a phone that supports Miracast |
@@ -20,5 +21,5 @@ What was decided, why, and what it costs. Newest first.
 | 2026-12-15 | Rust for the engine, Kotlin for Android, TypeScript for the page | Speed where it counts, Android's own language where its system is used | Three languages |
 | 2026-12-15 | Name: Deskwizer, by Xploitwizer | See [PLAN](../PLAN.md), section 12 | |
 
-Still open: how servers are paid for, domains and the security contact. See
+Still open: how servers are paid for, and the domains. See
 [PLAN](../PLAN.md), section 14.
