@@ -18,6 +18,7 @@
 | [Security](security.md) | What is protected, how, and what is not |
 | [Design](design.md) | How the desktop and the apps look and behave |
 | [Testing](testing.md) | Running the tests, and testing a new phone |
+| [Releasing](releasing.md) | Building, signing and publishing a version |
 | [Libraries](third-party.md) | Work by others inside Deskwizer, and its licences |
 | [Decisions](decisions.md) | Choices that were made, with their reasons |
 | [Devices](devices/README.md) | Results for each phone and TV |

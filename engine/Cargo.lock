@@ -607,7 +607,7 @@ checksum = "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
 
 [[package]]
 name = "deskwizer-android"
-version = "0.0.1"
+version = "0.1.0"
 dependencies = [
  "deskwizer-core",
  "deskwizer-starter",
@@ -618,7 +618,7 @@ dependencies = [
 
 [[package]]
 name = "deskwizer-core"
-version = "0.0.1"
+version = "0.1.0"
 dependencies = [
  "bytes",
  "hmac 0.13.0",
@@ -628,7 +628,7 @@ dependencies = [
 
 [[package]]
 name = "deskwizer-starter"
-version = "0.0.1"
+version = "0.1.0"
 dependencies = [
  "libadb",
  "tokio",
@@ -636,7 +636,7 @@ dependencies = [
 
 [[package]]
 name = "deskwizer-transport"
-version = "0.0.1"
+version = "0.1.0"
 dependencies = [
  "axum",
  "deskwizer-core",

@@ -12,6 +12,7 @@ windows, and shows it on a screen you already have: a laptop, a tablet, a TV, or
 It is an early prototype. It can be set up and started on the phone alone, without root and without a
 computer. Tested on emulators and, in part, on one real phone; see [devices](docs/devices/README.md).
 
+- **Get it:** [Downloads](https://github.com/XploitWizer/deskwizer/releases), a preview for phones with Android 11 or newer
 - **Use it:** [User guide](docs/user-guide.md), [TVs](docs/tv.md), [Troubleshooting](docs/troubleshooting.md)
 - **Build it:** [Architecture](docs/architecture.md), [all documents](docs/README.md), [Contributing](CONTRIBUTING.md)
 - **Where it is going:** [PLAN](PLAN.md), [CHANGELOG](CHANGELOG.md)

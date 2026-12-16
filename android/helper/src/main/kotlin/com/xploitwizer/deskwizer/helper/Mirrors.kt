@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.annotation.TargetApi
 import android.graphics.PixelFormat
 import android.hardware.HardwareBuffer
+import android.media.Image
 import android.media.ImageReader
 import android.os.Build
 import android.os.Handler
@@ -25,7 +26,7 @@ import android.view.SurfaceControl
  *   app, which may be waiting for Android, which waits for the graphics service.
  */
 internal class Mirrors(private val displayId: Int) {
-    private class Mirror(val stop: () -> Unit, val death: IBinder.DeathRecipient)
+    private class Mirror(val copy: Copy, val death: IBinder.DeathRecipient)
 
     private val running = HashMap<IBinder, Mirror>()
     private val pictures = Handler(HandlerThread("mirrors").apply { start() }.looper)
@@ -35,9 +36,9 @@ internal class Mirrors(private val displayId: Int) {
     fun start(token: IBinder, layer: SurfaceControl, width: Int, height: Int) {
         end(token)
         if (Build.VERSION.SDK_INT < 33) return // see docs/tv.md
-        val stop = mirror(layer, width, height)
+        val copy = Copy(layer, width, height)
         val death = IBinder.DeathRecipient { end(token) }
-        running[token] = Mirror(stop, death)
+        running[token] = Mirror(copy, death)
         try {
             token.linkToDeath(death, 0)
         } catch (_: RemoteException) {
@@ -49,32 +50,57 @@ internal class Mirrors(private val displayId: Int) {
     fun end(token: IBinder) {
         val mirror = running.remove(token) ?: return
         token.unlinkToDeath(mirror.death, 0)
-        mirror.stop()
+        mirror.copy.end()
     }
 
+    /** Everything in here runs on the thread of [pictures]. */
     @TargetApi(33)
     @SuppressLint("WrongConstant") // the format of a display
-    private fun mirror(layer: SurfaceControl, width: Int, height: Int): () -> Unit {
-        val usage = HardwareBuffer.USAGE_GPU_COLOR_OUTPUT or HardwareBuffer.USAGE_GPU_SAMPLED_IMAGE or HardwareBuffer.USAGE_COMPOSER_OVERLAY
-        val reader = ImageReader.newInstance(width, height, PixelFormat.RGBA_8888, PICTURES, usage)
-        reader.setOnImageAvailableListener({
-            val image = reader.acquireLatestImage() ?: return@setOnImageAvailableListener
-            val buffer = image.hardwareBuffer ?: return@setOnImageAvailableListener image.close()
+    private inner class Copy(private val layer: SurfaceControl, width: Int, height: Int) {
+        private val reader = ImageReader.newInstance(
+            width, height, PixelFormat.RGBA_8888, PICTURES,
+            HardwareBuffer.USAGE_GPU_COLOR_OUTPUT or HardwareBuffer.USAGE_GPU_SAMPLED_IMAGE or HardwareBuffer.USAGE_COMPOSER_OVERLAY,
+        )
+        private val endDisplay: () -> Unit
+        private var held = 0
+        private var missed = false
+        private var ended = false
+
+        init {
+            reader.setOnImageAvailableListener({ showLatest() }, pictures)
+            endDisplay = SystemApi.mirror(displayId, reader.surface, width, height)
+        }
+
+        private fun showLatest() {
+            // While its window is hidden or the phone is busy, the graphics service returns pictures
+            // late. Asking for more than there are would end the whole desktop.
+            missed = held == PICTURES
+            if (ended || missed) return
+            val image = reader.acquireLatestImage() ?: return
+            held++
+            val buffer = image.hardwareBuffer ?: return giveBack(image)
             SurfaceControl.Transaction().setBuffer(layer, buffer, image.fence) { released ->
                 // The graphics service has moved on to the next picture.
                 pictures.post {
-                    runCatching {
-                        image.setFence(released)
-                        image.close()
-                    }
+                    if (!ended) image.setFence(released)
+                    giveBack(image)
                 }
             }.apply()
             buffer.close()
-        }, pictures)
-        val release = SystemApi.mirror(displayId, reader.surface, width, height)
-        return {
-            release()
-            pictures.post { reader.close() }
+        }
+
+        private fun giveBack(image: Image) {
+            image.close()
+            held--
+            if (missed) showLatest()
+        }
+
+        fun end() {
+            endDisplay()
+            pictures.post {
+                ended = true
+                reader.close()
+            }
         }
     }
 

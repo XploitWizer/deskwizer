@@ -1,8 +1,18 @@
 # Changelog
 
-Nothing has been released yet. Dates are when the work was finished.
+Downloads are on [GitHub](https://github.com/XploitWizer/deskwizer/releases). Dates are when the work was finished.
 
-## 2026-12-16
+## 0.1.0, 2026-12-16
+
+The first version anyone can install. It is a preview; what has not been tested yet is listed in
+[devices](docs/devices/README.md) and [TVs](docs/tv.md). Everything below is in it.
+
+**Fixed: crashes**
+- The desktop could end suddenly when the app's live monitor was hidden and shown again, seen on a vivo phone.
+- The app crashed if the touchpad was used in the moment the desktop ended.
+
+**Smaller**
+- The phone app is a 6 MB download, the TV app 0.05 MB. The phone app needs a 64-bit phone.
 
 **Licence**
 - Deskwizer is open source under the MIT licence, all of it and for good. There will be no paid version.

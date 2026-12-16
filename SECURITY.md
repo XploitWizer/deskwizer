@@ -20,7 +20,7 @@ Never send a working QR code or a link with its secret. Restart the desktop firs
 
 ## Which version
 
-Nothing has been released yet. Reports should be about the newest state of the `main` branch.
+The newest [release](https://github.com/XploitWizer/deskwizer/releases) and the `main` branch.
 
 ## Please
 

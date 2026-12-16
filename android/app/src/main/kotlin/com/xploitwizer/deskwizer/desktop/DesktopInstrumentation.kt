@@ -10,6 +10,7 @@ import android.os.IBinder
 import android.view.View
 import android.view.WindowManager
 import android.view.WindowManager.LayoutParams
+import com.xploitwizer.deskwizer.HelperLink
 import com.xploitwizer.deskwizer.ScreenConnection
 import com.xploitwizer.deskwizer.helper.IHelper
 import com.xploitwizer.deskwizer.helper.Main
@@ -22,7 +23,7 @@ class DesktopInstrumentation : Instrumentation() {
 
     override fun onCreate(arguments: Bundle) {
         helper = arguments.getBinder(Main.EXTRA_HELPER)
-        helper?.let { claimSystemWindows(IHelper.Stub.asInterface(it), arguments.getInt(Main.EXTRA_DISPLAY, -1)) }
+        helper?.let { claimSystemWindows(HelperLink.to(it), arguments.getInt(Main.EXTRA_DISPLAY, -1)) }
         start()
     }
 
@@ -46,7 +47,7 @@ class DesktopInstrumentation : Instrumentation() {
         val binder = helper ?: return finish(Activity.RESULT_CANCELED, Bundle())
         // Without the helper there is no desktop to draw.
         binder.linkToDeath({ finish(Activity.RESULT_OK, Bundle()) }, 0)
-        val helper = IHelper.Stub.asInterface(binder)
+        val helper = HelperLink.to(binder)
         runOnMainSync {
             ScreenConnection.attach(targetContext, helper)
             DesktopShell(context, helper).start()

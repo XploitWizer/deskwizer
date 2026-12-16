@@ -94,6 +94,10 @@ put back afterwards.
 - **Android must never have to wait for our app.** If it does while our app waits for Android, the whole phone
   freezes for a minute and restarts. Two ways of mirroring the desktop did that, only once in ten times
   and only when the desktop ended suddenly; `Mirrors` explains them. Run `test:survive` after changing it.
+- **Android returns pictures late** while their window is hidden. `Mirrors` counts the ones it has handed out and
+  skips new ones until one comes back; asking for too many ends the helper.
+- **The helper can be gone at any moment,** and some phones report that only seconds later. `HelperLink` makes
+  late calls do nothing, so always get the helper through it.
 - **An app's own language does not reach windows on other displays.** `DeskTheme` passes it on.
 - **Some layers are never mirrored,** among them the highest one. That is why `Overlays.keepOnTop` opens
   the pointer again after every other overlay.

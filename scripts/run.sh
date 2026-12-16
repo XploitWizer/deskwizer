@@ -4,6 +4,7 @@
 #
 # Normally the desktop stops with Ctrl+C or when the cable is removed. With --unplug it keeps
 # running, so the phone can be used over Wi-Fi alone. Stop it in the Deskwizer app.
+# DESKWIZER_APK=release/deskwizer-….apk installs that file instead of the last debug build.
 set -eu
 cd "$(dirname "$0")/.."
 : "${ANDROID_HOME:=$HOME/Library/Android/sdk}"
@@ -19,7 +20,7 @@ ADB="$ANDROID_HOME/platform-tools/adb"
 # restores them when it is stopped in the app.
 "$ADB" shell "pkill -f '$APP.helper.[M]ain'; for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
     pgrep -f '$APP.helper.[M]ain' >/dev/null || break; sleep 0.25; done" || true
-"$ADB" install -r android/app/build/outputs/apk/debug/app-debug.apk
+"$ADB" install -r "${DESKWIZER_APK:-android/app/build/outputs/apk/debug/app-debug.apk}"
 APK=$("$ADB" shell pm path "$APP" | head -1 | cut -d: -f2 | tr -d '\r')
 START="CLASSPATH=$APK exec app_process / $APP.helper.Main $PORT"
 

@@ -1,8 +1,6 @@
 package com.xploitwizer.deskwizer.remote
 
 import android.os.IBinder
-import android.os.RemoteException
-import android.util.Log
 import android.view.KeyCharacterMap
 import android.view.KeyEvent
 import android.view.MotionEvent
@@ -91,18 +89,10 @@ class Remote(private val helper: IHelper, val width: Int, val height: Int) : Tou
     /** Writes text in any language at the cursor on the desktop. */
     fun type(text: String) = helper.type(text)
 
-    /** See IHelper. The helper may be gone already when a window closes. */
-    fun startMirror(token: IBinder, layer: SurfaceControl, width: Int, height: Int) = quietly { helper.startMirror(token, layer, width, height) }
+    /** See IHelper. */
+    fun startMirror(token: IBinder, layer: SurfaceControl, width: Int, height: Int) = helper.startMirror(token, layer, width, height)
 
-    fun endMirror(token: IBinder) = quietly { helper.endMirror(token) }
-
-    private fun quietly(call: () -> Unit) {
-        try {
-            call()
-        } catch (e: RemoteException) {
-            Log.w("Deskwizer", "Mirror", e)
-        }
-    }
+    fun endMirror(token: IBinder) = helper.endMirror(token)
 
     private fun send() {
         helper.pointer(buttons, x.toInt(), y.toInt())

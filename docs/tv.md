@@ -23,8 +23,8 @@ as soon as the TV is connected.
 
 ![Choosing the phone on the TV](ui/tv-app.jpg)
 
-1. Install `Deskwizer TV` on the TV. Until it is in app stores, install the file
-   `android/tv/build/outputs/apk/debug/tv-debug.apk` with `adb install` or a file manager.
+1. Install `Deskwizer TV` on the TV. Until it is in app stores, get `deskwizer-tv-….apk` from
+   [the downloads](https://github.com/XploitWizer/deskwizer/releases) and open it with a file manager on the TV, or use `adb install`.
 2. Start Deskwizer on the phone. Both must use the same network. The TV may use a network cable.
 3. Choose the phone on the TV, compare the number, tap **Allow** on the phone.
 

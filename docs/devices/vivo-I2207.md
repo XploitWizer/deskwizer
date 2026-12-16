@@ -1,7 +1,20 @@
 # vivo I2207
 
-Tested 2026-12-15. Android 15, MediaTek MT6877V, 6 GB, kernel 4.19. The new desktop, phone app and TV
-support from 2026-12-16 have not been tested on it yet.
+Tested 2026-12-15 and 2026-12-16. Android 15, MediaTek MT6877V, 6 GB, kernel 4.19.
+
+**The new desktop and phone app, 2026-12-16,** over USB, in a short test while its owner used the phone:
+
+| Check | Result |
+|---|---|
+| Installing over the old version, start | Works |
+| Dock, top bar, menu, launcher with search | Work |
+| Calculator in a window: move, resize, snap to the left half | Work |
+| Maximize, minimize, restore, close; typing; TVs; a long session; heat | Not tested yet |
+| Hiding and showing the app while the desktop moves | **Crashed.** Fixed in 0.1.0; the fix is tested on the emulator only |
+| Pictures a second while a window moves, with the live monitor in the app at the same time | 11 in one measurement. Too few; to be looked into |
+| Memory | App 242 MB, helper 81 MB |
+
+**The first prototype, 2026-12-15:**
 
 | Check | Result |
 |---|---|
@@ -16,7 +29,6 @@ support from 2026-12-16 have not been tested on it yet.
 | Frame rate while the desktop is moving | 58 fps over USB, hardware encoder |
 | Memory, app and helper together | About 170 MB, plus 45 MB swapped out |
 | Browser connection over Wi-Fi | Works (Chrome, Brave) |
-| Move, resize, snap, close; typing; a long session; heat | Not tested yet |
 
 vivo reports wireless debugging as off until the user has answered its question; `Starter.kt` allows
 for that.

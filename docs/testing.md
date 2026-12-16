@@ -59,3 +59,7 @@ play a video with sound, connect a TV if there is one, stop, and that the phone 
 3. `test:survive` with 100 times.
 4. One hour of video without a disconnect, watching temperature and memory.
 5. [CHANGELOG](../CHANGELOG.md) and the documents that a change touches are up to date.
+
+Test the files from `scripts/release.sh`, not a debug build: they are shrunk, which can break things.
+`DESKWIZER_APK=release/deskwizer-….apk scripts/run.sh --unplug <serial>` installs one. How to build and publish them
+is in [Releasing](releasing.md).

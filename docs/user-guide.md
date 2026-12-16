@@ -5,9 +5,18 @@ you already have is the screen.
 
 ![The app with the computer switched off](ui/phone-start.jpg) ![The app with the computer switched on](ui/phone-home.jpg)
 
+## Install it
+
+1. On the phone, open [the downloads](https://github.com/XploitWizer/deskwizer/releases) and get the newest `deskwizer-….apk`, about 6 MB. The
+   file with `tv` in its name is for TVs; see [TVs](tv.md).
+2. Open the file. Android asks whether the browser may install apps; allow it for this once.
+
+It is a preview for trying out. Deskwizer gets powerful access to the phone, so install it only from that page.
+If Android says the app cannot be installed, the phone may be too old: it needs Android 11 and a 64-bit chip.
+
 ## Set it up once
 
-You need a phone with Android 11 or newer, and Wi-Fi. It takes a few minutes and no computer.
+You need Wi-Fi. It takes a few minutes and no computer.
 The app shows one step at a time:
 
 1. **Turn on Developer options.** Open About phone and tap "Build number" seven times. Some phones call
