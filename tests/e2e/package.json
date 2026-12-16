@@ -1,0 +1,20 @@
+{
+  "name": "deskwizer-e2e",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node two-windows.mjs",
+    "test:wifi": "node wifi.mjs",
+    "test:sound": "node sound.mjs",
+    "test:sync": "node sync.mjs",
+    "test:tv": "node tv.mjs",
+    "test:typing": "node typing.mjs",
+    "test:survive": "node survive.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^26.1.0"
+  }
+}

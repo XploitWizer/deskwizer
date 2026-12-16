@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Only adb can start this; see tests/e2e/sync.mjs. -->
+        <activity
+            android:name=".test.FlashAndBeepActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:taskAffinity="com.xploitwizer.deskwizer.test" />
+        <!-- See tests/e2e/typing.mjs. -->
+        <activity
+            android:name=".test.TypingActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:taskAffinity="com.xploitwizer.deskwizer.typing" />
+    </application>
+</manifest>

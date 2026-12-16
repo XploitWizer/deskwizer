@@ -1,0 +1,12 @@
+<resources>
+    <string name="title">अपना फ़ोन चुनें</string>
+    <string name="searching">फ़ोन ढूँढे जा रहे हैं…</string>
+    <string name="help">अपने फ़ोन पर Deskwizer चालू करें। फ़ोन और यह टीवी एक ही नेटवर्क पर होने चाहिए।</string>
+    <string name="type_address">इसके बजाय पता लिखें</string>
+    <string name="address_hint">आपके फ़ोन पर दिख रहा पता, जैसे 192.168.1.5:8787</string>
+    <string name="connect">जोड़ें</string>
+    <string name="keys">तीर वाले बटन पॉइंटर चलाते हैं। OK से क्लिक, दबाकर रखने से राइट क्लिक। चैनल या फ़ास्ट-फ़ॉरवर्ड बटन से स्क्रॉल। बाहर आने के लिए Back दो बार दबाएँ।</string>
+    <string name="leave">बाहर आने के लिए Back फिर दबाएँ</string>
+    <string name="unreachable">इस फ़ोन तक नहीं पहुँच पा रहे। क्या उस पर Deskwizer अब भी चालू है?</string>
+    <string name="licences">मुफ़्त और ओपन सोर्स</string>
+</resources>

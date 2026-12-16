@@ -1,0 +1,12 @@
+.gradle/
+build/
+target/
+local.properties
+*.apk
+.DS_Store
+.idea/
+.kotlin/
+android/app/src/main/jniLibs/
+android/*/src/main/assets/licences.txt
+node_modules/
+receiver/web/dist/

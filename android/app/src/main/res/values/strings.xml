@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name" translatable="false">Deskwizer</string>
+    <string name="apps">Apps</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="all_windows">All windows</string>
+    <string name="no_windows">No open windows</string>
+    <string name="open">Open</string>
+    <string name="show">Show</string>
+    <string name="minimize">Minimize</string>
+    <string name="close">Close</string>
+    <string name="pin">Keep in dock</string>
+    <string name="unpin">Remove from dock</string>
+    <string name="app_details">App info</string>
+    <string name="phone_settings">Phone settings</string>
+    <string name="settings">Settings</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="connected">Connected</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="dark">Dark mode</string>
+    <string name="sound">Sound</string>
+    <string name="volume">Volume</string>
+    <string name="on_this_screen">On this screen</string>
+    <string name="on_the_phone">On the phone</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="stop_sure">Click again to stop</string>
+    <string name="welcome_title">Your phone is your computer</string>
+    <string name="welcome_ready">Press the power button to switch it on.</string>
+    <string name="where">Where do you want to see it?</string>
+    <string name="place_laptop">Laptop</string>
+    <string name="place_tv">TV</string>
+    <string name="place_tablet">Tablet</string>
+    <string name="place_phone">This phone</string>
+    <string name="laptop_network">Connect the laptop to the same Wi-Fi as this phone, or to this phone\'s hotspot.</string>
+    <string name="laptop_open">Open this address in its browser:</string>
+    <string name="laptop_allow">Compare the number on both screens and tap Allow here.</string>
+    <string name="phone_body">Use the desktop right here, without another screen. Sliding a finger moves the pointer, and three fingers open the keyboard. Swipe back to leave.</string>
+    <string name="phone_open">Open it here</string>
+    <string name="setup_progress">Step %1$d of %2$d</string>
+    <string-array name="setup_developer_steps">
+        <item>Open About phone.</item>
+        <item>Tap “Build number” seven times. Some phones call it “Software version”.</item>
+        <item>Come back here.</item>
+    </string-array>
+    <string-array name="setup_pair_steps">
+        <item>Tap Begin. Developer options opens.</item>
+        <item>Turn on “Wireless debugging”, then tap its name.</item>
+        <item>Tap “Pair device with pairing code”.</item>
+        <item>Pull down the notifications. Under Deskwizer, tap “Enter code” and type the 6 digits. If you do not see the button, pull the notification itself down.</item>
+    </string-array>
+    <string name="pair_offer_yes">Set it up now</string>
+    <string name="start">Start desktop</string>
+    <string name="start_working">Starting. If Android asks about wireless debugging, tap Allow.</string>
+    <string name="start_needs_wifi">Connect to Wi-Fi first. Android allows starting only on Wi-Fi.</string>
+    <string name="start_needs_debugging">Turn on Wireless debugging in Developer options, then try again.</string>
+    <string name="start_not_allowed">Android did not allow wireless debugging on this Wi-Fi. Try again and tap Allow.</string>
+    <string name="start_no_answer">Android did not answer. Turn Wi-Fi off and on, then try again.</string>
+    <string name="start_not_paired">Android no longer recognises Deskwizer. Set it up again.</string>
+    <string name="start_failed">The desktop could not start.</string>
+    <string name="pair_offer">Start without a computer next time</string>
+    <string name="pair_offer_body">Adds a Start button to this app. Deskwizer gets a key to this phone\'s debugging service. You can remove it in Developer options, under Wireless debugging.</string>
+    <string name="pair_working">Pairing with this phone…</string>
+    <string name="pair_channel">Setup</string>
+    <string name="pair_waiting">In Wireless debugging, tap “Pair device with pairing code”.</string>
+    <string name="pair_enter">Pull this down, tap “Enter code” and type the 6 digits.</string>
+    <string name="pair_enter_button">Enter code</string>
+    <string name="pair_code">6-digit code</string>
+    <string name="pair_wrong_code">That code did not work. Tap “Pair device with pairing code” again for a new one.</string>
+    <string name="pair_not_found">No pairing code found. Open Deskwizer and begin again.</string>
+    <string name="setup_intro">Set it up once. It takes a few minutes and needs no computer.</string>
+    <string name="setup_developer_title">Turn on Developer options</string>
+    <string name="setup_open_about">Open About phone</string>
+    <string name="setup_wifi_title">Connect to Wi-Fi</string>
+    <string name="setup_wifi_body">Setup needs Wi-Fi. It does not have to have internet.</string>
+    <string name="setup_open_wifi">Open Wi-Fi settings</string>
+    <string name="setup_pair_title">Pair Deskwizer with this phone</string>
+    <string name="setup_begin">Begin</string>
+    <string name="setup_needs_notifications">Allow notifications, because the code is typed into one.</string>
+    <string name="tv_showing">Showing on %s</string>
+    <string name="tv_app_title">Android TV, Google TV or Fire TV</string>
+    <string name="tv_app_body">Install “Deskwizer TV” on the TV and open it. It finds this phone on the same Wi-Fi.</string>
+    <string name="tv_cast_title">Without a cable</string>
+    <string name="tv_cast_body">Use the TV\'s screen sharing. It is often called Miracast, Screen Share or Smart View. On a TV without it, plug in a Miracast adapter. The desktop appears on the TV by itself.</string>
+    <string name="tv_cast_open">Find the TV</string>
+    <string name="tv_mirror_open">My TV copies the phone</string>
+    <string name="tv_cast_missing">Look for “Cast”, “Screen share” or “Smart View” in your phone\'s quick settings.</string>
+    <string name="tv_cable_title">With a cable</string>
+    <string name="tv_cable_body">Plug a USB-C to HDMI adapter into the phone. This needs a phone with video output on its USB-C port. The desktop appears on the TV by itself.</string>
+    <string name="touchpad">Touchpad</string>
+    <string name="touchpad_close">Close</string>
+    <string name="touchpad_help">Slide to move, tap to click.\nTwo fingers scroll, and tap for a right click.\nTap, then slide to drag.</string>
+    <string name="touchpad_left">Left button</string>
+    <string name="touchpad_right">Right button</string>
+    <string name="touchpad_keyboard">Keyboard</string>
+    <string name="back">Back</string>
+    <string name="connect_scan">Scan this code with a tablet or another phone on the same Wi-Fi.</string>
+    <string name="connect_private">Anyone who scans the code can use this phone. Do not share a picture of it.</string>
+    <string name="qr_description">QR code to connect a screen</string>
+    <string name="no_network">Connect to Wi-Fi or turn on the phone\'s hotspot to use another screen.</string>
+    <plurals name="screens_connected">
+        <item quantity="one">%d screen connected</item>
+        <item quantity="other">%d screens connected</item>
+    </plurals>
+    <string name="no_screens">No screen connected</string>
+    <string name="sound_on_screen">The connected screen plays the sound. This phone stays quiet.</string>
+    <string name="sound_on_phone">This phone plays the sound, on its speaker or your headphones.</string>
+    <string name="stop">Stop desktop</string>
+    <string name="allow_title">Allow this screen?</string>
+    <string name="allow_body">It will see and control the desktop on this phone. Allow it only if you are connecting now and it shows the same number.</string>
+    <string name="allow">Allow</string>
+    <string name="refuse">Do not allow</string>
+    <string name="licences_link">Free and open source</string>
+    <string name="licences_title">Free and open source</string>
+    <string name="licences_body">Deskwizer by Xploitwizer belongs to everyone. You may use, change and share it under the MIT licence. Work by others is inside it too. These are all the licences:</string>
+</resources>

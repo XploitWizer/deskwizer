@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name" translatable="false">Deskwizer TV</string>
+    <string name="title">Choose your phone</string>
+    <string name="searching">Looking for phones…</string>
+    <string name="help">Start Deskwizer on your phone. The phone and this TV must use the same network.</string>
+    <string name="type_address">Type the address instead</string>
+    <string name="address_hint">The address your phone shows, like 192.168.1.5:8787</string>
+    <string name="connect">Connect</string>
+    <string name="keys">Arrows move the pointer. OK clicks, hold it for a right click. Channel or fast-forward keys scroll. Press Back twice to leave.</string>
+    <string name="leave">Press Back again to leave</string>
+    <string name="unreachable">This phone cannot be reached. Is Deskwizer still running on it?</string>
+    <string name="licences">Free and open source</string>
+</resources>

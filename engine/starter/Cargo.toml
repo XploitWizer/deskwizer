@@ -1,0 +1,10 @@
+[package]
+name = "deskwizer-starter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+libadb = { version = "0.9", features = ["tokio", "pairing", "host-keys"] }
+tokio = { version = "1", features = ["net", "rt", "time"] }

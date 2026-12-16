@@ -1,0 +1,17 @@
+[package]
+name = "deskwizer-android"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "deskwizer"
+crate-type = ["cdylib"]
+
+[dependencies]
+deskwizer-core = { path = "../core" }
+deskwizer-transport = { path = "../transport" }
+deskwizer-starter = { path = "../starter" }
+jni = "0.21"
+tokio = { version = "1", features = ["rt-multi-thread", "net"] }
