@@ -289,6 +289,6 @@ manage/            Setting up many phones at once, for schools
 
 ## 14. Decisions still open
 
-1. Register the domains and accounts, and run a trademark search.
+1. Run a trademark search. The website is [deskwizer.xploitwizer.com](https://deskwizer.xploitwizer.com).
 2. How costs such as servers for remote access are covered, now that nothing is sold.
 3. Phones and TVs available for testing, with brand, model and memory.

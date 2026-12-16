@@ -1,7 +1,9 @@
 # Deskwizer
 
-Your phone is your computer. Deskwizer, by Xploitwizer, gives an Android phone a real desktop with apps in
-windows, and shows it on a screen you already have: a laptop, a tablet, a TV, or the phone itself.
+Your phone is your computer. Deskwizer, by Xploitwizer, gives an Android phone a real desktop, with apps in
+windows, on a laptop, TV or tablet you already have, or on the phone itself. Free and open source.
+
+**[deskwizer.xploitwizer.com](https://deskwizer.xploitwizer.com)**
 
 ![Apps in windows on the desktop](docs/ui/windows.jpg)
 
